@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Controle de Gastos Residenciais
 
 Sistema para cadastro de pessoas, cadastro de transações (receitas/despesas) e consulta de totais consolidados.
@@ -107,3 +108,7 @@ dotnet publish -c Release -o ./publish
 cd frontend
 npm run build
 ```
+=======
+# controle-gastos-residenciais
+controle-gastos-residenciais
+>>>>>>> 67cd3fbafbd03f0511248dc104442992b26ad875
